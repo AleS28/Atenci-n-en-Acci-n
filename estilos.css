@@ -1,0 +1,102 @@
+/* Estilos pastel cartoon para toda la web */
+
+:root {
+  --rosa: #ffd5e5;
+  --amarillo: #fff7b1;
+  --azul: #c7eaff;
+  --lila: #e7d9ff;
+  --texto: #333;
+  --blanco: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--azul);
+  color: var(--texto);
+}
+
+header {
+  background: var(--rosa);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--texto);
+  background: var(--amarillo);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: var(--lila);
+}
+
+/* Secciones */
+section {
+  width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--blanco);
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+section p {
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+/* Tarjetas en actividades */
+.card {
+  background: var(--rosa);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* Podcast */
+.podcast-container {
+  background: var(--amarillo);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+audio {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: var(--rosa);
+  text-align: center;
+}
